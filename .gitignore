@@ -1,0 +1,4 @@
+algorithms
+tests
+*.o
+.DS_Store
